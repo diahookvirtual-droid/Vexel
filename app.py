@@ -12,7 +12,7 @@ st.set_page_config(page_title="PDF Figure Extractor", layout="wide")
 st.title("PDF Figure Extraction using YOLO")
 
 
-MODEL_PATH = "best.pt"
+MODEL_PATH = "models/best.pt"
 
 
 @st.cache_resource
